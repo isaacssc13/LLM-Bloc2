@@ -115,8 +115,55 @@ main article img {
 figcaption { padding: 15px; text-align: center; font-weight: bold; }
 .plataformes { margin-top: 40px; }
 .categories { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
-footer { background-color: #b74720; color: white; text-align: center; padding: 20px; }
-footer a { color: white; }
+/* Peu de pàgina */
+
+footer {
+    background-color: #b74720;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.contingut-footer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.contingut-footer div {
+    flex: 1;
+    min-width: 200px;
+}
+
+footer h3 {
+    margin-bottom: 15px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer li {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid white;
+    margin: 25px 0;
+}
 
 .logos {
     display: flex;
@@ -137,13 +184,16 @@ footer a { color: white; }
 }
 
 .logos img {
-    width: 150px;
+    width: 100px;
     height: 100px;
     object-fit: contain;
+    mix-blend-mode: multiply;
 }
 
 .logos a:hover {
-    transform: scale(1.05);
-    box-shadow: 0 4px 10px gray;
+    background-color: transparent;
 }
 
+.logos a:hover img {
+    transform: scale(1.05);
+}

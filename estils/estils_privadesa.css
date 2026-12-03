@@ -1,0 +1,34 @@
+@import url("estilsweb.css");
+
+
+main section {
+    margin-top: 30px;
+}
+
+
+h2 {
+    color: #b74720;
+}
+
+
+main p {
+    line-height: 1.6;
+}
+
+
+main ul {
+    padding-left: 30px;
+}
+
+main li {
+    margin-bottom: 10px;
+}
+
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
