@@ -17,7 +17,7 @@ header {
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
 }
 
-header h1 {
+header h1, header .marca {
     margin: 0;
     font-size: 28px;
     letter-spacing: 3px;
@@ -69,7 +69,7 @@ main section p {
     font-size: 17px;
 }
 
-main h3 {
+main .destacats {
     text-align: center;
     font-size: 28px;
     color: #b74720;
@@ -196,4 +196,32 @@ footer hr {
 
 .logos a:hover img {
     transform: scale(1.05);
+}
+
+.titol {
+    margin: 0 0 15px;
+    font-size: 30px;
+    color: #b74720;
+}
+
+a:focus-visible, button:focus-visible, :is(input, select, textarea, .taula):focus-visible {
+    outline: 3px solid #144a8b;
+    outline-offset: 3px;
+}
+
+header a:focus-visible, footer a:focus-visible { outline-color: white; }
+
+@media (max-width: 640px) {
+    header {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 14px 18px;
+    }
+
+    header nav { flex-wrap: wrap; }
+    header nav a { padding: 7px 10px; }
+    main { padding: 24px 16px; }
+    main section { padding: 24px 16px; }
+    main article { grid-template-columns: minmax(0, 1fr); }
+    main article img { height: auto; }
 }

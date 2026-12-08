@@ -17,11 +17,14 @@ main p {
 
 
 main ul {
-    padding-left: 30px;
+    width: fit-content;
+    margin: 20px auto;
+    padding-left: 25px;
+    text-align: left;
 }
 
 main li {
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
 

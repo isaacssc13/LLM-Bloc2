@@ -87,3 +87,6 @@ button:hover {
     color: #b74720;
     text-decoration: underline;
 }
+form :is(input, select, textarea) { min-width: 0; }
+#prova-completada { display: none; }
+#prova-completada:target { display: block; font-weight: bold; }

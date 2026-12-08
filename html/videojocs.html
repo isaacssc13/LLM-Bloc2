@@ -4,16 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gamefy - Videojocs</title>
+    <meta name="description" content="Compara videojocs per a PlayStation, Xbox i Nintendo segons el gènere i el preu orientatiu.">
     <link rel="stylesheet" href="../estils/estils_videojocs.css">
 </head>
 
 <body>
 
     <header>
-        <h1>Gamefy</h1>
+        <p class="marca">Gamefy</p>
 
         <nav>
-            <a href="gamefy.html">Inici</a>
+            <a href="../index.html">Inici</a>
             <a href="videojocs.html">Videojocs</a>
             <a href="contactes.html">Contactes</a>
         </nav>
@@ -22,7 +23,7 @@
     <main>
 
         <section>
-            <h2>Catàleg de videojocs</h2>
+            <h1 class="titol">Catàleg de videojocs</h1>
             <p>Descobreix els nostres videojocs per a cada plataforma.</p>
 
         <div class="logos">
@@ -52,18 +53,18 @@
             <article>
                 <figure>
                     <img src="../img/GTA_6.webp" alt="GTA VI">
-                    <figcaption>GTA VI</figcaption>
+                    <figcaption><h3>GTA VI</h3></figcaption>
                     <p>Aventura d'acció en un món obert.</p>
                     <p class="preu">79,99 €</p>
-                    <button>Comprar</button>
+                    <a class="boto" href="contactes.html#formulari" aria-label="Consulta la disponibilitat de GTA VI">Consultar disponibilitat</a>
                 </figure>
 
                 <figure>
                     <img src="../img/spiderman.jpg" alt="Spider-Man 2">
-                    <figcaption>Spider-Man 2</figcaption>
+                    <figcaption><h3>Spider-Man 2</h3></figcaption>
                     <p>Explora Nova York amb Spider-Man.</p>
                     <p class="preu">69,99 €</p>
-                    <button>Comprar</button>
+                    <a class="boto" href="contactes.html#formulari" aria-label="Consulta la disponibilitat de Spider-Man 2">Consultar disponibilitat</a>
                 </figure>
             </article>
         </section>
@@ -75,18 +76,18 @@
             <article>
                 <figure>
                     <img src="../img/forza.jpg" alt="Forza Horizon 5">
-                    <figcaption>Forza Horizon 5</figcaption>
+                    <figcaption><h3>Forza Horizon 5</h3></figcaption>
                     <p>Competeix en curses de cotxes per Mèxic.</p>
                     <p class="preu">49,99 €</p>
-                    <button>Comprar</button>
+                    <a class="boto" href="contactes.html#formulari" aria-label="Consulta la disponibilitat de Forza Horizon 5">Consultar disponibilitat</a>
                 </figure>
 
                 <figure>
                     <img src="../img/halo.jpg" alt="Halo Infinite">
-                    <figcaption>Halo Infinite</figcaption>
+                    <figcaption><h3>Halo Infinite</h3></figcaption>
                     <p>Aventura d'acció i ciència-ficció.</p>
                     <p class="preu">39,99 €</p>
-                    <button>Comprar</button>
+                    <a class="boto" href="contactes.html#formulari" aria-label="Consulta la disponibilitat de Halo Infinite">Consultar disponibilitat</a>
                 </figure>
             </article>
         </section>
@@ -98,22 +99,41 @@
             <article>
                 <figure>
                     <img src="../img/zelda.jpg" alt="The Legend of Zelda">
-                    <figcaption>The Legend of Zelda</figcaption>
+                    <figcaption><h3>The Legend of Zelda</h3></figcaption>
                     <p>Explora un món ple de misteris i aventures.</p>
                     <p class="preu">59,99 €</p>
-                    <button>Comprar</button>
+                    <a class="boto" href="contactes.html#formulari" aria-label="Consulta la disponibilitat de The Legend of Zelda">Consultar disponibilitat</a>
                 </figure>
 
                 <figure>
                     <img src="../img/mario.jpg" alt="Mario Kart 8 Deluxe">
-                    <figcaption>Mario Kart 8 Deluxe</figcaption>
+                    <figcaption><h3>Mario Kart 8 Deluxe</h3></figcaption>
                     <p>Competeix en curses amb els personatges de Mario.</p>
                     <p class="preu">49,99 €</p>
-                    <button>Comprar</button>
+                    <a class="boto" href="contactes.html#formulari" aria-label="Consulta la disponibilitat de Mario Kart 8 Deluxe">Consultar disponibilitat</a>
                 </figure>
             </article>
         </section>
 
+        <section>
+            <h2>Comparativa de videojocs</h2>
+            <div class="taula" tabindex="0" role="region" aria-label="Comparativa de videojocs">
+                <table itemscope itemtype="https://schema.org/ItemList">
+                    <caption itemprop="name">Gènere i preu orientatiu per plataforma</caption>
+                    <thead>
+                        <tr><th scope="col">Joc</th><th scope="col">Plataforma</th><th scope="col">Gènere</th><th scope="col">Preu</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr itemprop="itemListElement" itemscope itemtype="https://schema.org/VideoGame"><th scope="row" itemprop="name">GTA VI</th><td itemprop="gamePlatform">PlayStation</td><td itemprop="genre">Acció i aventura</td><td>79,99 €</td></tr>
+                        <tr itemprop="itemListElement" itemscope itemtype="https://schema.org/VideoGame"><th scope="row" itemprop="name">Spider-Man 2</th><td itemprop="gamePlatform">PlayStation</td><td itemprop="genre">Acció i aventura</td><td>69,99 €</td></tr>
+                        <tr itemprop="itemListElement" itemscope itemtype="https://schema.org/VideoGame"><th scope="row" itemprop="name">Forza Horizon 5</th><td itemprop="gamePlatform">Xbox</td><td itemprop="genre">Curses</td><td>49,99 €</td></tr>
+                        <tr itemprop="itemListElement" itemscope itemtype="https://schema.org/VideoGame"><th scope="row" itemprop="name">Halo Infinite</th><td itemprop="gamePlatform">Xbox</td><td itemprop="genre">Acció i ciència-ficció</td><td>39,99 €</td></tr>
+                        <tr itemprop="itemListElement" itemscope itemtype="https://schema.org/VideoGame"><th scope="row" itemprop="name">The Legend of Zelda</th><td itemprop="gamePlatform">Nintendo Switch</td><td itemprop="genre">Acció i aventura</td><td>59,99 €</td></tr>
+                        <tr itemprop="itemListElement" itemscope itemtype="https://schema.org/VideoGame"><th scope="row" itemprop="name">Mario Kart 8 Deluxe</th><td itemprop="gamePlatform">Nintendo Switch</td><td itemprop="genre">Curses</td><td>49,99 €</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
     </main>
 
     <footer>

@@ -75,3 +75,10 @@ button {
 button:hover {
     background-color: #e67e22;
 }
+
+figcaption h3 { margin: 0; font-size: inherit; }
+.taula { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background-color: white; }
+caption { padding: 10px; }
+th, td { padding: 8px; border: 1px solid #b74720; text-align: left; }
+td:last-child { white-space: nowrap; }
