@@ -225,3 +225,34 @@ header a:focus-visible, footer a:focus-visible { outline-color: white; }
     main article { grid-template-columns: minmax(0, 1fr); }
     main article img { height: auto; }
 }
+
+.jocs-destacats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.jocs-destacats figure {
+    margin: 0;
+    min-width: 0;
+    text-align: center;
+}
+
+.jocs-destacats img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.jocs-destacats figcaption {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+@media (max-width: 650px) {
+    .jocs-destacats {
+        grid-template-columns: 1fr;
+    }
+}
